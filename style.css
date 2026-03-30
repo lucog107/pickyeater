@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  background: white;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif; 
+}
+
+h1 {
+  font-size: 44px;
+  letter-spacing: 3px;
+  margin: 25px 0;
+}
+
+h2 {
+  margin-bottom: 40px;
+  font-weight: normal;
+}
+
+.menu {
+  width: 750px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 60px;
+  column-gap: 80px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  position: relative; 
+}
+
+.item img {
+  width: 160px;
+  height: 120px;
+  object-fit: contain;
+}
+
+
+.effect {
+  height: 30px;
+  margin-top: 5px;
+  font-size: 26px;
+  pointer-events: none;
+}
+
+.pop {
+  animation: pop 0.6s ease-out;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.5);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.buttons {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  font-size: 20px;
+  width: 55px;       
+  height: 40px;      
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #eee;
+}
+
+.like.active {
+  background-color: #7CFC8A;
+}
+
+.unlike.active {
+  background-color: #FF7B7B;
+}
+
+button:hover {
+  transform: scale(1.08);
+}

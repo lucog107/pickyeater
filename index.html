@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Menu</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<script>
+function choose(btn) {
+
+  let buttons = btn.parentElement.querySelectorAll("button");
+  buttons.forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+
+  // EFFECT PART
+  let item = btn.closest(".item");
+  let effectBox = item.querySelector(".effect");
+
+  const effects = [
+  "🎉","⭐","❤️","🔥","✨","🌈","⚡","🍀",
+  "🍕","🍔","🍩","🍓","🍟","🌮","🍣","🍦",
+  "🥑","🍪","🍰","🥨","🧁","🍒","🍉","🍇",
+  "🥕","🌽","🥥"
+];
+
+  let items = document.querySelectorAll(".item");
+  let index = Array.from(items).indexOf(item);
+
+  let effect = effects[index % effects.length];
+
+  effectBox.textContent = effect;
+
+  effectBox.classList.remove("pop");
+  void effectBox.offsetWidth;
+  effectBox.classList.add("pop");
+}
+</script>
+
+</head>
+
+<body>
+<br>
+<h1>MENU</h1>
+
+<h2>What do you truly like? Are you a picky eater? 🤔🍔🍕</h2>
+
+<div class="menu">
+
+<div class="item">
+  <img src="images/image1.png">
+  <div class="effect"></div>
+  <div class="buttons">
+    <button class="like" onclick="choose(this)">👍</button>
+    <button class="unlike" onclick="choose(this)">👎</button>
+  </div>
+</div>
+
+<div class="item">
+  <img src="images/image2.png">
+  <div class="effect"></div>
+  <div class="buttons">
+    <button class="like" onclick="choose(this)">👍</button>
+    <button class="unlike" onclick="choose(this)">👎</button>
+  </div>
+</div>
+
+<div class="item">
+  <img src="images/image3.png">
+  <div class="effect"></div>
+  <div class="buttons">
+    <button class="like" onclick="choose(this)">👍</button>
+    <button class="unlike" onclick="choose(this)">👎</button>
+  </div>
+</div>
+
+<div class="item"><img src="images/image4.webp"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image5.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image6.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+
+<div class="item"><img src="images/image7.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image8.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image9.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+
+<div class="item"><img src="images/image10.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image11.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image12.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+
+<div class="item"><img src="images/image13.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image14.webp"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image15.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+
+<div class="item"><img src="images/image16.webp"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image17.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image18.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+
+<div class="item"><img src="images/image19.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image20.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image21.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image22.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image23.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image24.png.webp"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image25.png.webp"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image26.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+<div class="item"><img src="images/image27.png"><div class="effect"></div><div class="buttons"><button class="like" onclick="choose(this)">👍</button><button class="unlike" onclick="choose(this)">👎</button></div></div>
+
+<br>
+</div>
+
+</body>
+</html>
